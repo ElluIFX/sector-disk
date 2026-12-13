@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Folder Name="/src/">
+    <Project Path="src/Sector.App/Sector.App.csproj" />
+    <Project Path="src/Sector.Core/Sector.Core.csproj" />
+  </Folder>
+</Solution>
